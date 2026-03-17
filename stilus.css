@@ -1,0 +1,15 @@
+main {
+    text-align: center;
+    justify-content: center;
+}
+
+table{
+    text-align: center;
+    border: 1px solid black;
+    background-color: beige;
+}
+
+article{
+    display: flex;
+    justify-content: space-around;
+}
